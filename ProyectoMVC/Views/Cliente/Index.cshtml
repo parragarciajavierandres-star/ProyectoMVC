@@ -1,0 +1,45 @@
+﻿@model ProyectoMVC.Models.Cliente
+
+<h1>Registro Cliente</h1>
+
+<form onsubmit="mostrarMensaje(event)">
+
+    <div class="mb-3">
+        <label>Nombre</label>
+        <input type="text" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label>Apellidos</label>
+        <input type="text" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label>DNI</label>
+        <input type="text" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label>Direccion</label>
+        <input type="text" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+        <label>Telefono</label>
+        <input type="text" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        Guardar
+    </button>
+
+</form>
+
+<script>
+    function mostrarMensaje(event) {
+
+        event.preventDefault();
+
+        alert("Guardado con éxito");
+    }
+</script>
