@@ -1,0 +1,26 @@
+﻿@model ProyectoMVC.Models.Electrodomestico
+
+<h2>Registro Electrodoméstico</h2>
+
+<form asp-action="Procesar" method="post">
+
+    <label>Tipo</label>
+    <input asp-for="Tipo" class="form-control" />
+
+    <br />
+
+    <label>Modelo</label>
+    <input asp-for="Modelo" class="form-control" />
+
+    <br />
+
+    <label>Precio</label>
+    <input asp-for="Precio" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Guardar
+    </button>
+
+</form>

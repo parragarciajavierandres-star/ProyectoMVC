@@ -9,5 +9,11 @@ namespace ProyectoMVC.Controllers
         {
             return View();
         }
+
+        [HttpPost]
+        public IActionResult Procesar(Cliente cliente)
+        {
+            return View("Resultado", cliente);
+        }
     }
 }

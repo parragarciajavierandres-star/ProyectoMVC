@@ -1,45 +1,36 @@
 ﻿@model ProyectoMVC.Models.Cliente
 
-<h1>Registro Cliente</h1>
+<h2>Registro Cliente</h2>
 
-<form onsubmit="mostrarMensaje(event)">
+<form asp-action="Procesar" method="post">
 
-    <div class="mb-3">
-        <label>Nombre</label>
-        <input type="text" class="form-control" required />
-    </div>
+    <label>Nombre</label>
+    <input asp-for="Nombre" class="form-control" />
 
-    <div class="mb-3">
-        <label>Apellidos</label>
-        <input type="text" class="form-control" required />
-    </div>
+    <br />
 
-    <div class="mb-3">
-        <label>DNI</label>
-        <input type="text" class="form-control" required />
-    </div>
+    <label>Apellidos</label>
+    <input asp-for="Apellidos" class="form-control" />
 
-    <div class="mb-3">
-        <label>Direccion</label>
-        <input type="text" class="form-control" required />
-    </div>
+    <br />
 
-    <div class="mb-3">
-        <label>Telefono</label>
-        <input type="text" class="form-control" required />
-    </div>
+    <label>DNI</label>
+    <input asp-for="DNI" class="form-control" />
+
+    <br />
+
+    <label>Direccion</label>
+    <input asp-for="Direccion" class="form-control" />
+
+    <br />
+
+    <label>Telefono</label>
+    <input asp-for="Telefono" class="form-control" />
+
+    <br />
 
     <button type="submit" class="btn btn-success">
         Guardar
     </button>
 
 </form>
-
-<script>
-    function mostrarMensaje(event) {
-
-        event.preventDefault();
-
-        alert("Guardado con éxito");
-    }
-</script>

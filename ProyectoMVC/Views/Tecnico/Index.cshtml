@@ -1,0 +1,31 @@
+﻿@model ProyectoMVC.Models.Tecnico
+
+<h2>Registro Técnico</h2>
+
+<form asp-action="Procesar" method="post">
+
+    <label>Nombre</label>
+    <input asp-for="Nombre" class="form-control" />
+
+    <br />
+
+    <label>Apellidos</label>
+    <input asp-for="Apellidos" class="form-control" />
+
+    <br />
+
+    <label>NIF</label>
+    <input asp-for="NIF" class="form-control" />
+
+    <br />
+
+    <label>Movil</label>
+    <input asp-for="Movil" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Guardar
+    </button>
+
+</form>
